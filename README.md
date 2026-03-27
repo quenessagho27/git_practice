@@ -1,2 +1,2 @@
-# git_practice
+# My first git project
 first git project
